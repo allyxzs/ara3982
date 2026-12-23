@@ -1,0 +1,33 @@
+{
+ "n": 3982,
+ "name": "Travel Budget Coach",
+ "function": "hands-on coach for currency & travel money with weekly challenges and progress tracking",
+ "palette": "#7dd3fc",
+ "layout": "bench",
+ "port": 39820,
+ "defaults": [
+  250,
+  12.0,
+  6.0,
+  75.0
+ ],
+ "result": [
+  3000.0,
+  1125.0,
+  50.0,
+  1875.0
+ ],
+ "inputs": [
+  "Weekly challenge amount",
+  "Weeks in the challenge",
+  "Weeks completed so far",
+  "Success rate so far (%)"
+ ],
+ "outputs": [
+  "Challenge target total",
+  "Set aside so far",
+  "Adherence so far (%)",
+  "Still to go"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M28 92 L52 40 L70 76 L92 24\" fill=\"none\" stroke=\"#7dd3fc\" stroke-width=\"9\" stroke-linecap=\"round\"/></svg>"
+}
